@@ -1,0 +1,7 @@
+{"ts": "2026-11-30T14:20:37", "kind": "run_start", "mode": "morning", "equity": 88367.95, "hwm": 100432.77, "drawdown": -0.1201, "dry_run": false}
+{"ts": "2026-11-30T14:21:45", "kind": "data_asof", "signal_date": "2026-11-27", "trade_date": "2026-11-30", "sessions": 309}
+{"ts": "2026-11-30T14:21:45", "kind": "submit_window", "target": "09:30", "waited_s": 494.4, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-11-30T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "MPC", "side": "sell", "qty": 25.6685, "order_type": "market", "limit_price": null, "client_order_id": "A-MPC-20261130-sell"}
+{"ts": "2026-11-30T14:30:00", "kind": "exit_reason", "ticker": "MPC", "sleeve": "A", "days_held": 2, "signal_date": "2026-11-27", "reason": "first up-close", "trigger_close": 359.8, "prior_close": 346.27, "trigger_session": "2026-11-27"}
+{"ts": "2026-11-30T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "WST", "side": "buy", "qty": 24.7648, "order_type": "limit", "limit_price": 356.83, "client_order_id": "A-WST-20261130-buy"}
+{"ts": "2026-11-30T14:30:00", "kind": "run_end", "mode": "morning"}
