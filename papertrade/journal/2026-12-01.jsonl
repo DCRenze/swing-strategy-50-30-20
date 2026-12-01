@@ -1,0 +1,13 @@
+{"ts": "2026-12-01T14:20:29", "kind": "trade_closed", "dry_run": null, "ticker": "MPC", "sleeve": "A", "entry_date": "2026-11-25", "exit_date": "2026-11-30", "entry_px": 341.97, "exit_px": 367.4563, "qty": 25.6685, "ret": 0.0745, "pnl": 654.19}
+{"ts": "2026-12-01T14:20:29", "kind": "position_closed", "ticker": "MPC", "sleeve": "A", "entry_date": "2026-11-25", "entry_px": 341.97}
+{"ts": "2026-12-01T14:20:29", "kind": "run_start", "mode": "morning", "equity": 88490.6, "hwm": 100432.77, "drawdown": -0.1189, "dry_run": false}
+{"ts": "2026-12-01T14:21:50", "kind": "data_asof", "signal_date": "2026-11-30", "trade_date": "2026-12-01", "sessions": 310}
+{"ts": "2026-12-01T14:21:50", "kind": "submit_window", "target": "09:30", "waited_s": 489.5, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-12-01T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "WST", "side": "buy", "qty": 24.4646, "order_type": "limit", "limit_price": 361.71, "client_order_id": "A-WST-20261201-buy"}
+{"ts": "2026-12-01T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "BJ", "side": "buy", "qty": 91.9718, "order_type": "limit", "limit_price": 96.21, "client_order_id": "A-BJ-20261201-buy"}
+{"ts": "2026-12-01T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "GME", "side": "buy", "qty": 356.897, "order_type": "limit", "limit_price": 24.79, "client_order_id": "A-GME-20261201-buy"}
+{"ts": "2026-12-01T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "QGEN", "side": "buy", "qty": 180.7415, "order_type": "limit", "limit_price": 48.96, "client_order_id": "A-QGEN-20261201-buy"}
+{"ts": "2026-12-01T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "PRMB", "side": "buy", "qty": 396.448, "order_type": "limit", "limit_price": 22.32, "client_order_id": "A-PRMB-20261201-buy"}
+{"ts": "2026-12-01T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "HRL", "side": "buy", "qty": 406.0752, "order_type": "limit", "limit_price": 21.79, "client_order_id": "A-HRL-20261201-buy"}
+{"ts": "2026-12-01T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "MTN", "side": "buy", "qty": 66.2763, "order_type": "limit", "limit_price": 133.52, "client_order_id": "A-MTN-20261201-buy"}
+{"ts": "2026-12-01T14:30:00", "kind": "run_end", "mode": "morning"}

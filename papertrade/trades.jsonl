@@ -177,3 +177,4 @@
 {"ticker": "SNOW", "sleeve": "A", "entry_date": "2026-11-17", "exit_date": "2026-11-19", "entry_px": 268.6345, "exit_px": 289.71, "qty": 32.617, "ret": 0.0785, "pnl": 687.42}
 {"ticker": "JPM", "sleeve": "A", "entry_date": "2026-11-19", "exit_date": "2026-11-24", "entry_px": 318.3849, "exit_px": 315.7003, "qty": 27.8653, "ret": -0.0084, "pnl": -74.81}
 {"ticker": "ADI", "sleeve": "A", "entry_date": "2026-11-20", "exit_date": "2026-11-24", "entry_px": 362.74, "exit_px": 324.6705, "qty": 24.4679, "ret": -0.1049, "pnl": -931.48}
+{"ticker": "MPC", "sleeve": "A", "entry_date": "2026-11-25", "exit_date": "2026-11-30", "entry_px": 341.97, "exit_px": 367.4563, "qty": 25.6685, "ret": 0.0745, "pnl": 654.19}
