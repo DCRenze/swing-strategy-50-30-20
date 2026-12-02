@@ -1,4 +1,10 @@
 {
-  "positions": {},
+  "positions": {
+    "QGEN": {
+      "sleeve": "A",
+      "entry_date": "2026-12-01",
+      "entry_px": 48.96
+    }
+  },
   "hwm": 100432.77
 }
