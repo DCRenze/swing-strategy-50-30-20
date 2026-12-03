@@ -1,0 +1,16 @@
+{"ts": "2026-12-03T14:20:32", "kind": "run_start", "mode": "morning", "equity": 88479.75, "hwm": 100432.77, "drawdown": -0.119, "dry_run": false}
+{"ts": "2026-12-03T14:21:52", "kind": "data_asof", "signal_date": "2026-12-02", "trade_date": "2026-12-03", "sessions": 311}
+{"ts": "2026-12-03T14:21:52", "kind": "submit_window", "target": "09:30", "waited_s": 487.9, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-12-03T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "QGEN", "side": "sell", "qty": 180.7415, "order_type": "market", "limit_price": null, "client_order_id": "A-QGEN-20261203-sell"}
+{"ts": "2026-12-03T14:30:00", "kind": "exit_reason", "ticker": "QGEN", "sleeve": "A", "days_held": 2, "signal_date": "2026-12-02", "reason": "first up-close", "trigger_close": 48.99, "prior_close": 48.93, "trigger_session": "2026-12-02"}
+{"ts": "2026-12-03T14:30:01", "kind": "order_submitted", "sleeve": "A", "ticker": "MSFT", "side": "buy", "qty": 19.0347, "order_type": "limit", "limit_price": 464.83, "client_order_id": "A-MSFT-20261203-buy"}
+{"ts": "2026-12-03T14:30:01", "kind": "order_submitted", "sleeve": "A", "ticker": "WMT", "side": "buy", "qty": 71.1035, "order_type": "limit", "limit_price": 124.44, "client_order_id": "A-WMT-20261203-buy"}
+{"ts": "2026-12-03T14:30:01", "kind": "order_error", "error": "{\"code\":42210000,\"message\":\"asset \\\"BRK-B\\\" not found\"}", "sleeve": "A", "ticker": "BRK-B", "side": "buy", "qty": 15.5399, "order_type": "limit", "limit_price": 569.37, "client_order_id": "A-BRK-B-20261203-buy"}
+{"ts": "2026-12-03T14:30:02", "kind": "order_submitted", "sleeve": "A", "ticker": "GILD", "side": "buy", "qty": 51.7372, "order_type": "limit", "limit_price": 171.02, "client_order_id": "A-GILD-20261203-buy"}
+{"ts": "2026-12-03T14:30:03", "kind": "order_submitted", "sleeve": "A", "ticker": "CMCSA", "side": "buy", "qty": 356.6218, "order_type": "limit", "limit_price": 24.81, "client_order_id": "A-CMCSA-20261203-buy"}
+{"ts": "2026-12-03T14:30:03", "kind": "order_submitted", "sleeve": "A", "ticker": "GM", "side": "buy", "qty": 111.0515, "order_type": "limit", "limit_price": 79.67, "client_order_id": "A-GM-20261203-buy"}
+{"ts": "2026-12-03T14:30:04", "kind": "order_submitted", "sleeve": "A", "ticker": "FISV", "side": "buy", "qty": 159.3416, "order_type": "limit", "limit_price": 55.53, "client_order_id": "A-FISV-20261203-buy"}
+{"ts": "2026-12-03T14:30:04", "kind": "order_submitted", "sleeve": "A", "ticker": "DHI", "side": "buy", "qty": 61.3449, "order_type": "limit", "limit_price": 144.23, "client_order_id": "A-DHI-20261203-buy"}
+{"ts": "2026-12-03T14:30:05", "kind": "order_submitted", "sleeve": "A", "ticker": "TSCO", "side": "buy", "qty": 240.8786, "order_type": "limit", "limit_price": 36.73, "client_order_id": "A-TSCO-20261203-buy"}
+{"ts": "2026-12-03T14:30:05", "kind": "skip", "sleeve": "A", "ticker": "AON", "reason": "sleeve full"}
+{"ts": "2026-12-03T14:30:05", "kind": "run_end", "mode": "morning"}
