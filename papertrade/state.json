@@ -1,9 +1,14 @@
 {
   "positions": {
-    "QGEN": {
+    "CMCSA": {
       "sleeve": "A",
-      "entry_date": "2026-12-01",
-      "entry_px": 48.96
+      "entry_date": "2026-12-03",
+      "entry_px": 24.81
+    },
+    "FISV": {
+      "sleeve": "A",
+      "entry_date": "2026-12-03",
+      "entry_px": 55.05
     }
   },
   "hwm": 100432.77

@@ -1,0 +1,18 @@
+{"ts": "2026-12-04T14:20:27", "kind": "trade_closed", "dry_run": null, "ticker": "QGEN", "sleeve": "A", "entry_date": "2026-12-01", "exit_date": "2026-12-03", "entry_px": 48.96, "exit_px": 48.9216, "qty": 180.7415, "ret": -0.0008, "pnl": -6.93}
+{"ts": "2026-12-04T14:20:27", "kind": "position_closed", "ticker": "QGEN", "sleeve": "A", "entry_date": "2026-12-01", "entry_px": 48.96}
+{"ts": "2026-12-04T14:20:27", "kind": "position_adopted", "ticker": "CMCSA", "sleeve": "A", "entry_date": "2026-12-03", "entry_px": 24.81}
+{"ts": "2026-12-04T14:20:27", "kind": "position_adopted", "ticker": "FISV", "sleeve": "A", "entry_date": "2026-12-03", "entry_px": 55.05}
+{"ts": "2026-12-04T14:20:27", "kind": "run_start", "mode": "morning", "equity": 88862.17, "hwm": 100432.77, "drawdown": -0.1152, "dry_run": false}
+{"ts": "2026-12-04T14:21:35", "kind": "data_asof", "signal_date": "2026-12-03", "trade_date": "2026-12-04", "sessions": 311}
+{"ts": "2026-12-04T14:21:35", "kind": "submit_window", "target": "09:30", "waited_s": 504.5, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-12-04T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "MSFT", "side": "buy", "qty": 19.4981, "order_type": "limit", "limit_price": 455.75, "client_order_id": "A-MSFT-20261204-buy"}
+{"ts": "2026-12-04T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "WMT", "side": "buy", "qty": 71.6984, "order_type": "limit", "limit_price": 123.94, "client_order_id": "A-WMT-20261204-buy"}
+{"ts": "2026-12-04T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "GILD", "side": "buy", "qty": 52.6767, "order_type": "limit", "limit_price": 168.69, "client_order_id": "A-GILD-20261204-buy"}
+{"ts": "2026-12-04T14:30:01", "kind": "order_submitted", "sleeve": "A", "ticker": "HCA", "side": "buy", "qty": 19.7675, "order_type": "limit", "limit_price": 449.54, "client_order_id": "A-HCA-20261204-buy"}
+{"ts": "2026-12-04T14:30:01", "kind": "order_submitted", "sleeve": "A", "ticker": "GM", "side": "buy", "qty": 111.8082, "order_type": "limit", "limit_price": 79.48, "client_order_id": "A-GM-20261204-buy"}
+{"ts": "2026-12-04T14:30:01", "kind": "order_submitted", "sleeve": "A", "ticker": "RBLX", "side": "buy", "qty": 162.507, "order_type": "limit", "limit_price": 54.68, "client_order_id": "A-RBLX-20261204-buy"}
+{"ts": "2026-12-04T14:30:02", "kind": "order_submitted", "sleeve": "A", "ticker": "CTAS", "side": "buy", "qty": 41.4231, "order_type": "limit", "limit_price": 214.52, "client_order_id": "A-CTAS-20261204-buy"}
+{"ts": "2026-12-04T14:30:02", "kind": "skip", "sleeve": "A", "ticker": "FISV", "reason": "already held"}
+{"ts": "2026-12-04T14:30:02", "kind": "order_submitted", "sleeve": "A", "ticker": "JHX", "side": "buy", "qty": 320.9573, "order_type": "limit", "limit_price": 27.69, "client_order_id": "A-JHX-20261204-buy"}
+{"ts": "2026-12-04T14:30:02", "kind": "skip", "sleeve": "A", "ticker": "TSCO", "reason": "sleeve full"}
+{"ts": "2026-12-04T14:30:02", "kind": "run_end", "mode": "morning"}
