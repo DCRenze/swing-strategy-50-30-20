@@ -9,6 +9,11 @@
       "sleeve": "A",
       "entry_date": "2026-12-03",
       "entry_px": 55.05
+    },
+    "MSFT": {
+      "sleeve": "A",
+      "entry_date": "2026-12-04",
+      "entry_px": 455.3
     }
   },
   "hwm": 100432.77

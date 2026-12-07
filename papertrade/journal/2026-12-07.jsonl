@@ -1,0 +1,15 @@
+{"ts": "2026-12-07T14:20:34", "kind": "position_adopted", "ticker": "MSFT", "sleeve": "A", "entry_date": "2026-12-04", "entry_px": 455.3}
+{"ts": "2026-12-07T14:20:34", "kind": "run_start", "mode": "morning", "equity": 88318.88, "hwm": 100432.77, "drawdown": -0.1206, "dry_run": false}
+{"ts": "2026-12-07T14:21:42", "kind": "data_asof", "signal_date": "2026-12-04", "trade_date": "2026-12-07", "sessions": 309}
+{"ts": "2026-12-07T14:21:42", "kind": "submit_window", "target": "09:30", "waited_s": 497.7, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-12-07T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "MSFT", "reason": "already held"}
+{"ts": "2026-12-07T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "TXN", "side": "buy", "qty": 32.6859, "order_type": "limit", "limit_price": 270.2, "client_order_id": "A-TXN-20261207-buy"}
+{"ts": "2026-12-07T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "MPC", "side": "buy", "qty": 24.1846, "order_type": "limit", "limit_price": 365.19, "client_order_id": "A-MPC-20261207-buy"}
+{"ts": "2026-12-07T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "NTRA", "side": "buy", "qty": 30.1506, "order_type": "limit", "limit_price": 292.93, "client_order_id": "A-NTRA-20261207-buy"}
+{"ts": "2026-12-07T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "PYPL", "side": "buy", "qty": 157.019, "order_type": "limit", "limit_price": 56.25, "client_order_id": "A-PYPL-20261207-buy"}
+{"ts": "2026-12-07T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "TSCO", "side": "buy", "qty": 242.5056, "order_type": "limit", "limit_price": 36.42, "client_order_id": "A-TSCO-20261207-buy"}
+{"ts": "2026-12-07T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "NI", "side": "buy", "qty": 200.1356, "order_type": "limit", "limit_price": 44.13, "client_order_id": "A-NI-20261207-buy"}
+{"ts": "2026-12-07T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "CLF", "side": "buy", "qty": 781.3548, "order_type": "limit", "limit_price": 11.3, "client_order_id": "A-CLF-20261207-buy"}
+{"ts": "2026-12-07T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "GME", "reason": "sleeve full"}
+{"ts": "2026-12-07T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "BEN", "reason": "sleeve full"}
+{"ts": "2026-12-07T14:30:00", "kind": "run_end", "mode": "morning"}
