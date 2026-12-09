@@ -1,0 +1,23 @@
+{"ts": "2026-12-09T14:20:34", "kind": "trade_closed", "dry_run": null, "ticker": "CMCSA", "sleeve": "A", "entry_date": "2026-12-03", "exit_date": "2026-12-08", "entry_px": 24.81, "exit_px": 26.38, "qty": 356.6218, "ret": 0.0633, "pnl": 559.9}
+{"ts": "2026-12-09T14:20:34", "kind": "position_closed", "ticker": "CMCSA", "sleeve": "A", "entry_date": "2026-12-03", "entry_px": 24.81}
+{"ts": "2026-12-09T14:20:34", "kind": "trade_closed", "dry_run": null, "ticker": "FISV", "sleeve": "A", "entry_date": "2026-12-03", "exit_date": "2026-12-08", "entry_px": 55.05, "exit_px": 54.5369, "qty": 159.3416, "ret": -0.0093, "pnl": -81.76}
+{"ts": "2026-12-09T14:20:34", "kind": "position_closed", "ticker": "FISV", "sleeve": "A", "entry_date": "2026-12-03", "entry_px": 55.05}
+{"ts": "2026-12-09T14:20:34", "kind": "trade_closed", "dry_run": null, "ticker": "MSFT", "sleeve": "A", "entry_date": "2026-12-04", "exit_date": "2026-12-08", "entry_px": 455.3, "exit_px": 464.9865, "qty": 19.4981, "ret": 0.0213, "pnl": 188.87}
+{"ts": "2026-12-09T14:20:34", "kind": "position_closed", "ticker": "MSFT", "sleeve": "A", "entry_date": "2026-12-04", "entry_px": 455.3}
+{"ts": "2026-12-09T14:20:34", "kind": "position_adopted", "ticker": "EMR", "sleeve": "A", "entry_date": "2026-12-08", "entry_px": 159.09}
+{"ts": "2026-12-09T14:20:34", "kind": "run_start", "mode": "morning", "equity": 89027.41, "hwm": 100432.77, "drawdown": -0.1136, "dry_run": false}
+{"ts": "2026-12-09T14:21:32", "kind": "data_asof", "signal_date": "2026-12-08", "trade_date": "2026-12-09", "sessions": 311}
+{"ts": "2026-12-09T14:21:32", "kind": "submit_window", "target": "09:30", "waited_s": 507.7, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-12-09T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "TSCO", "side": "sell", "qty": 242.5056, "order_type": "market", "limit_price": null, "client_order_id": "A-TSCO-20261209-sell"}
+{"ts": "2026-12-09T14:30:00", "kind": "exit_reason", "ticker": "TSCO", "sleeve": "A", "days_held": 2, "signal_date": "2026-12-08", "reason": "first up-close", "trigger_close": 34.97, "prior_close": 34.79, "trigger_session": "2026-12-08"}
+{"ts": "2026-12-09T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "GE", "side": "buy", "qty": 27.1551, "order_type": "limit", "limit_price": 327.85, "client_order_id": "A-GE-20261209-buy"}
+{"ts": "2026-12-09T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "APH", "side": "buy", "qty": 120.363, "order_type": "limit", "limit_price": 73.97, "client_order_id": "A-APH-20261209-buy"}
+{"ts": "2026-12-09T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "VLO", "side": "buy", "qty": 26.4576, "order_type": "limit", "limit_price": 336.49, "client_order_id": "A-VLO-20261209-buy"}
+{"ts": "2026-12-09T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "COP", "side": "buy", "qty": 66.3157, "order_type": "limit", "limit_price": 134.25, "client_order_id": "A-COP-20261209-buy"}
+{"ts": "2026-12-09T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "MPC", "side": "buy", "qty": 25.345, "order_type": "limit", "limit_price": 351.26, "client_order_id": "A-MPC-20261209-buy"}
+{"ts": "2026-12-09T14:30:01", "kind": "order_submitted", "sleeve": "A", "ticker": "HUM", "side": "buy", "qty": 21.8585, "order_type": "limit", "limit_price": 407.29, "client_order_id": "A-HUM-20261209-buy"}
+{"ts": "2026-12-09T14:30:01", "kind": "order_submitted", "sleeve": "A", "ticker": "ENTG", "side": "buy", "qty": 64.3872, "order_type": "limit", "limit_price": 138.27, "client_order_id": "A-ENTG-20261209-buy"}
+{"ts": "2026-12-09T14:30:01", "kind": "skip", "sleeve": "A", "ticker": "EMR", "reason": "already held"}
+{"ts": "2026-12-09T14:30:01", "kind": "order_submitted", "sleeve": "A", "ticker": "TLN", "side": "buy", "qty": 25.2634, "order_type": "limit", "limit_price": 352.4, "client_order_id": "A-TLN-20261209-buy"}
+{"ts": "2026-12-09T14:30:01", "kind": "skip", "sleeve": "A", "ticker": "AME", "reason": "sleeve full"}
+{"ts": "2026-12-09T14:30:01", "kind": "run_end", "mode": "morning"}

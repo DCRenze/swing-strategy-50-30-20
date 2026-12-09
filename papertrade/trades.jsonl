@@ -179,3 +179,6 @@
 {"ticker": "ADI", "sleeve": "A", "entry_date": "2026-11-20", "exit_date": "2026-11-24", "entry_px": 362.74, "exit_px": 324.6705, "qty": 24.4679, "ret": -0.1049, "pnl": -931.48}
 {"ticker": "MPC", "sleeve": "A", "entry_date": "2026-11-25", "exit_date": "2026-11-30", "entry_px": 341.97, "exit_px": 367.4563, "qty": 25.6685, "ret": 0.0745, "pnl": 654.19}
 {"ticker": "QGEN", "sleeve": "A", "entry_date": "2026-12-01", "exit_date": "2026-12-03", "entry_px": 48.96, "exit_px": 48.9216, "qty": 180.7415, "ret": -0.0008, "pnl": -6.93}
+{"ticker": "CMCSA", "sleeve": "A", "entry_date": "2026-12-03", "exit_date": "2026-12-08", "entry_px": 24.81, "exit_px": 26.38, "qty": 356.6218, "ret": 0.0633, "pnl": 559.9}
+{"ticker": "FISV", "sleeve": "A", "entry_date": "2026-12-03", "exit_date": "2026-12-08", "entry_px": 55.05, "exit_px": 54.5369, "qty": 159.3416, "ret": -0.0093, "pnl": -81.76}
+{"ticker": "MSFT", "sleeve": "A", "entry_date": "2026-12-04", "exit_date": "2026-12-08", "entry_px": 455.3, "exit_px": 464.9865, "qty": 19.4981, "ret": 0.0213, "pnl": 188.87}

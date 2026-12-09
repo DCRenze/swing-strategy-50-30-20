@@ -1,24 +1,14 @@
 {
   "positions": {
-    "CMCSA": {
-      "sleeve": "A",
-      "entry_date": "2026-12-03",
-      "entry_px": 24.81
-    },
-    "FISV": {
-      "sleeve": "A",
-      "entry_date": "2026-12-03",
-      "entry_px": 55.05
-    },
-    "MSFT": {
-      "sleeve": "A",
-      "entry_date": "2026-12-04",
-      "entry_px": 455.3
-    },
     "TSCO": {
       "sleeve": "A",
       "entry_date": "2026-12-07",
       "entry_px": 36.16
+    },
+    "EMR": {
+      "sleeve": "A",
+      "entry_date": "2026-12-08",
+      "entry_px": 159.09
     }
   },
   "hwm": 100432.77
