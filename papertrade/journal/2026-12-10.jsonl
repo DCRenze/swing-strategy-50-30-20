@@ -1,0 +1,16 @@
+{"ts": "2026-12-10T14:20:38", "kind": "trade_closed", "dry_run": null, "ticker": "TSCO", "sleeve": "A", "entry_date": "2026-12-07", "exit_date": "2026-12-09", "entry_px": 36.16, "exit_px": 34.93, "qty": 242.5056, "ret": -0.034, "pnl": -298.28}
+{"ts": "2026-12-10T14:20:38", "kind": "position_closed", "ticker": "TSCO", "sleeve": "A", "entry_date": "2026-12-07", "entry_px": 36.16}
+{"ts": "2026-12-10T14:20:38", "kind": "run_start", "mode": "morning", "equity": 88903.3, "hwm": 100432.77, "drawdown": -0.1148, "dry_run": false}
+{"ts": "2026-12-10T14:21:27", "kind": "data_asof", "signal_date": "2026-12-09", "trade_date": "2026-12-10", "sessions": 311}
+{"ts": "2026-12-10T14:21:27", "kind": "submit_window", "target": "09:30", "waited_s": 512.8, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-12-10T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "COST", "side": "buy", "qty": 8.3253, "order_type": "limit", "limit_price": 1067.87, "client_order_id": "A-COST-20261210-buy"}
+{"ts": "2026-12-10T14:30:00", "kind": "order_error", "error": "{\"code\":42210000,\"message\":\"asset \\\"BRK-B\\\" not found\"}", "sleeve": "A", "ticker": "BRK-B", "side": "buy", "qty": 15.7398, "order_type": "limit", "limit_price": 564.83, "client_order_id": "A-BRK-B-20261210-buy"}
+{"ts": "2026-12-10T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "HD", "side": "buy", "qty": 25.7943, "order_type": "limit", "limit_price": 344.66, "client_order_id": "A-HD-20261210-buy"}
+{"ts": "2026-12-10T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "MRK", "side": "buy", "qty": 63.9515, "order_type": "limit", "limit_price": 139.02, "client_order_id": "A-MRK-20261210-buy"}
+{"ts": "2026-12-10T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "NXPI", "side": "buy", "qty": 35.3598, "order_type": "limit", "limit_price": 251.42, "client_order_id": "A-NXPI-20261210-buy"}
+{"ts": "2026-12-10T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "GILD", "side": "buy", "qty": 52.7432, "order_type": "limit", "limit_price": 168.56, "client_order_id": "A-GILD-20261210-buy"}
+{"ts": "2026-12-10T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "LIN", "side": "buy", "qty": 17.3274, "order_type": "limit", "limit_price": 513.08, "client_order_id": "A-LIN-20261210-buy"}
+{"ts": "2026-12-10T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "PM", "side": "buy", "qty": 48.3501, "order_type": "limit", "limit_price": 183.87, "client_order_id": "A-PM-20261210-buy"}
+{"ts": "2026-12-10T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "ACN", "side": "buy", "qty": 37.821, "order_type": "limit", "limit_price": 235.06, "client_order_id": "A-ACN-20261210-buy"}
+{"ts": "2026-12-10T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "UNP", "reason": "sleeve full"}
+{"ts": "2026-12-10T14:30:00", "kind": "run_end", "mode": "morning"}
