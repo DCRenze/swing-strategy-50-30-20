@@ -4,6 +4,31 @@
       "sleeve": "A",
       "entry_date": "2026-12-08",
       "entry_px": 159.09
+    },
+    "COST": {
+      "sleeve": "A",
+      "entry_date": "2026-12-10",
+      "entry_px": 1067.7729
+    },
+    "HD": {
+      "sleeve": "A",
+      "entry_date": "2026-12-10",
+      "entry_px": 344.6
+    },
+    "LIN": {
+      "sleeve": "A",
+      "entry_date": "2026-12-10",
+      "entry_px": 513.0135
+    },
+    "NXPI": {
+      "sleeve": "A",
+      "entry_date": "2026-12-10",
+      "entry_px": 251.34
+    },
+    "PM": {
+      "sleeve": "A",
+      "entry_date": "2026-12-10",
+      "entry_px": 183.86
     }
   },
   "hwm": 100432.77

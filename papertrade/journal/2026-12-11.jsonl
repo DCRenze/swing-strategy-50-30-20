@@ -1,0 +1,19 @@
+{"ts": "2026-12-11T14:20:27", "kind": "position_adopted", "ticker": "COST", "sleeve": "A", "entry_date": "2026-12-10", "entry_px": 1067.7729}
+{"ts": "2026-12-11T14:20:27", "kind": "position_adopted", "ticker": "HD", "sleeve": "A", "entry_date": "2026-12-10", "entry_px": 344.6}
+{"ts": "2026-12-11T14:20:27", "kind": "position_adopted", "ticker": "LIN", "sleeve": "A", "entry_date": "2026-12-10", "entry_px": 513.0135}
+{"ts": "2026-12-11T14:20:27", "kind": "position_adopted", "ticker": "NXPI", "sleeve": "A", "entry_date": "2026-12-10", "entry_px": 251.34}
+{"ts": "2026-12-11T14:20:27", "kind": "position_adopted", "ticker": "PM", "sleeve": "A", "entry_date": "2026-12-10", "entry_px": 183.86}
+{"ts": "2026-12-11T14:20:27", "kind": "run_start", "mode": "morning", "equity": 88322.3, "hwm": 100432.77, "drawdown": -0.1206, "dry_run": false}
+{"ts": "2026-12-11T14:21:31", "kind": "data_asof", "signal_date": "2026-12-10", "trade_date": "2026-12-11", "sessions": 311}
+{"ts": "2026-12-11T14:21:31", "kind": "submit_window", "target": "09:30", "waited_s": 509.0, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-12-11T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "WMT", "side": "buy", "qty": 72.0252, "order_type": "limit", "limit_price": 122.63, "client_order_id": "A-WMT-20261211-buy"}
+{"ts": "2026-12-11T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "COST", "reason": "already held"}
+{"ts": "2026-12-11T14:30:00", "kind": "order_error", "error": "{\"code\":42210000,\"message\":\"asset \\\"BRK-B\\\" not found\"}", "sleeve": "A", "ticker": "BRK-B", "side": "buy", "qty": 15.8641, "order_type": "limit", "limit_price": 556.74, "client_order_id": "A-BRK-B-20261211-buy"}
+{"ts": "2026-12-11T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "JNJ", "side": "buy", "qty": 34.9861, "order_type": "limit", "limit_price": 252.45, "client_order_id": "A-JNJ-20261211-buy"}
+{"ts": "2026-12-11T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "XOM", "side": "buy", "qty": 55.6829, "order_type": "limit", "limit_price": 158.62, "client_order_id": "A-XOM-20261211-buy"}
+{"ts": "2026-12-11T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "KO", "reason": "sleeve full"}
+{"ts": "2026-12-11T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "HD", "reason": "sleeve full"}
+{"ts": "2026-12-11T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "CVX", "reason": "sleeve full"}
+{"ts": "2026-12-11T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "MRK", "reason": "sleeve full"}
+{"ts": "2026-12-11T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "NXPI", "reason": "sleeve full"}
+{"ts": "2026-12-11T14:30:00", "kind": "run_end", "mode": "morning"}
