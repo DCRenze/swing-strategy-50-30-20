@@ -183,3 +183,6 @@
 {"ticker": "FISV", "sleeve": "A", "entry_date": "2026-12-03", "exit_date": "2026-12-08", "entry_px": 55.05, "exit_px": 54.5369, "qty": 159.3416, "ret": -0.0093, "pnl": -81.76}
 {"ticker": "MSFT", "sleeve": "A", "entry_date": "2026-12-04", "exit_date": "2026-12-08", "entry_px": 455.3, "exit_px": 464.9865, "qty": 19.4981, "ret": 0.0213, "pnl": 188.87}
 {"ticker": "TSCO", "sleeve": "A", "entry_date": "2026-12-07", "exit_date": "2026-12-09", "entry_px": 36.16, "exit_px": 34.93, "qty": 242.5056, "ret": -0.034, "pnl": -298.28}
+{"ticker": "EMR", "sleeve": "A", "entry_date": "2026-12-08", "exit_date": "2026-12-14", "entry_px": 159.09, "exit_px": 154.25, "qty": 55.7994, "ret": -0.0304, "pnl": -270.07}
+{"ticker": "HD", "sleeve": "A", "entry_date": "2026-12-10", "exit_date": "2026-12-14", "entry_px": 344.6, "exit_px": 345.577, "qty": 25.7943, "ret": 0.0028, "pnl": 25.2}
+{"ticker": "NXPI", "sleeve": "A", "entry_date": "2026-12-10", "exit_date": "2026-12-14", "entry_px": 251.34, "exit_px": 248.5809, "qty": 35.3598, "ret": -0.011, "pnl": -97.56}
