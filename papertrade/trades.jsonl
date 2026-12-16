@@ -186,3 +186,4 @@
 {"ticker": "EMR", "sleeve": "A", "entry_date": "2026-12-08", "exit_date": "2026-12-14", "entry_px": 159.09, "exit_px": 154.25, "qty": 55.7994, "ret": -0.0304, "pnl": -270.07}
 {"ticker": "HD", "sleeve": "A", "entry_date": "2026-12-10", "exit_date": "2026-12-14", "entry_px": 344.6, "exit_px": 345.577, "qty": 25.7943, "ret": 0.0028, "pnl": 25.2}
 {"ticker": "NXPI", "sleeve": "A", "entry_date": "2026-12-10", "exit_date": "2026-12-14", "entry_px": 251.34, "exit_px": 248.5809, "qty": 35.3598, "ret": -0.011, "pnl": -97.56}
+{"ticker": "PM", "sleeve": "A", "entry_date": "2026-12-10", "exit_date": "2026-12-15", "entry_px": 183.86, "exit_px": 182.6975, "qty": 48.3501, "ret": -0.0063, "pnl": -56.21}
