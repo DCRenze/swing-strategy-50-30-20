@@ -1,24 +1,9 @@
 {
   "positions": {
-    "LIN": {
-      "sleeve": "A",
-      "entry_date": "2026-12-10",
-      "entry_px": 513.0135
-    },
-    "XOM": {
-      "sleeve": "A",
-      "entry_date": "2026-12-11",
-      "entry_px": 153.33
-    },
     "AAPL": {
       "sleeve": "A",
       "entry_date": "2026-12-14",
       "entry_px": 333.25
-    },
-    "MA": {
-      "sleeve": "A",
-      "entry_date": "2026-12-15",
-      "entry_px": 647.4
     }
   },
   "hwm": 100432.77

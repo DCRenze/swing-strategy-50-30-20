@@ -188,3 +188,6 @@
 {"ticker": "NXPI", "sleeve": "A", "entry_date": "2026-12-10", "exit_date": "2026-12-14", "entry_px": 251.34, "exit_px": 248.5809, "qty": 35.3598, "ret": -0.011, "pnl": -97.56}
 {"ticker": "PM", "sleeve": "A", "entry_date": "2026-12-10", "exit_date": "2026-12-15", "entry_px": 183.86, "exit_px": 182.6975, "qty": 48.3501, "ret": -0.0063, "pnl": -56.21}
 {"ticker": "COST", "sleeve": "A", "entry_date": "2026-12-10", "exit_date": "2026-12-16", "entry_px": 1067.7729, "exit_px": 998.27, "qty": 8.3253, "ret": -0.0651, "pnl": -578.63}
+{"ticker": "LIN", "sleeve": "A", "entry_date": "2026-12-10", "exit_date": "2026-12-17", "entry_px": 513.0135, "exit_px": 490.59, "qty": 17.3274, "ret": -0.0437, "pnl": -388.54}
+{"ticker": "XOM", "sleeve": "A", "entry_date": "2026-12-11", "exit_date": "2026-12-17", "entry_px": 153.33, "exit_px": 148.4444, "qty": 55.6829, "ret": -0.0319, "pnl": -272.04}
+{"ticker": "MA", "sleeve": "A", "entry_date": "2026-12-15", "exit_date": "2026-12-17", "entry_px": 647.4, "exit_px": 640.63, "qty": 13.5469, "ret": -0.0105, "pnl": -91.71}
