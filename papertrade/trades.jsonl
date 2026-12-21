@@ -191,3 +191,4 @@
 {"ticker": "LIN", "sleeve": "A", "entry_date": "2026-12-10", "exit_date": "2026-12-17", "entry_px": 513.0135, "exit_px": 490.59, "qty": 17.3274, "ret": -0.0437, "pnl": -388.54}
 {"ticker": "XOM", "sleeve": "A", "entry_date": "2026-12-11", "exit_date": "2026-12-17", "entry_px": 153.33, "exit_px": 148.4444, "qty": 55.6829, "ret": -0.0319, "pnl": -272.04}
 {"ticker": "MA", "sleeve": "A", "entry_date": "2026-12-15", "exit_date": "2026-12-17", "entry_px": 647.4, "exit_px": 640.63, "qty": 13.5469, "ret": -0.0105, "pnl": -91.71}
+{"ticker": "AAPL", "sleeve": "A", "entry_date": "2026-12-14", "exit_date": "2026-12-18", "entry_px": 333.25, "exit_px": 329.1, "qty": 26.5121, "ret": -0.0125, "pnl": -110.03}
