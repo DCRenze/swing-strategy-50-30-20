@@ -1,0 +1,17 @@
+{"ts": "2026-12-24T14:20:28", "kind": "run_start", "mode": "morning", "equity": 87225.89, "hwm": 100432.77, "drawdown": -0.1315, "dry_run": false}
+{"ts": "2026-12-24T14:21:19", "kind": "data_asof", "signal_date": "2026-12-23", "trade_date": "2026-12-24", "sessions": 311}
+{"ts": "2026-12-24T14:21:19", "kind": "submit_window", "target": "09:30", "waited_s": 520.0, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-12-24T14:30:00", "kind": "warning", "ticker": "LLY", "msg": "multiple up-closes since entry - exiting now (overdue)"}
+{"ts": "2026-12-24T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "LLY", "side": "sell", "qty": 6.6934, "order_type": "market", "limit_price": null, "client_order_id": "A-LLY-20261224-sell"}
+{"ts": "2026-12-24T14:30:00", "kind": "exit_reason", "ticker": "LLY", "sleeve": "A", "days_held": 4, "signal_date": "2026-12-23", "reason": "up-close (overdue)", "up_closes_since_entry": 2, "trigger_close": 1321.72, "prior_close": 1314.47, "trigger_session": "2026-12-22"}
+{"ts": "2026-12-24T14:30:01", "kind": "order_submitted", "sleeve": "A", "ticker": "INSM", "side": "buy", "qty": 51.6909, "order_type": "limit", "limit_price": 168.75, "client_order_id": "A-INSM-20261224-buy"}
+{"ts": "2026-12-24T14:30:02", "kind": "order_submitted", "sleeve": "A", "ticker": "ENTG", "side": "buy", "qty": 63.1614, "order_type": "limit", "limit_price": 138.1, "client_order_id": "A-ENTG-20261224-buy"}
+{"ts": "2026-12-24T14:30:03", "kind": "order_submitted", "sleeve": "A", "ticker": "VIK", "side": "buy", "qty": 92.7432, "order_type": "limit", "limit_price": 94.05, "client_order_id": "A-VIK-20261224-buy"}
+{"ts": "2026-12-24T14:30:03", "kind": "order_submitted", "sleeve": "A", "ticker": "SMMT", "side": "buy", "qty": 406.5144, "order_type": "limit", "limit_price": 21.46, "client_order_id": "A-SMMT-20261224-buy"}
+{"ts": "2026-12-24T14:30:04", "kind": "order_submitted", "sleeve": "A", "ticker": "LH", "side": "buy", "qty": 23.2882, "order_type": "limit", "limit_price": 374.55, "client_order_id": "A-LH-20261224-buy"}
+{"ts": "2026-12-24T14:30:06", "kind": "order_submitted", "sleeve": "A", "ticker": "INCY", "side": "buy", "qty": 78.2188, "order_type": "limit", "limit_price": 111.52, "client_order_id": "A-INCY-20261224-buy"}
+{"ts": "2026-12-24T14:30:07", "kind": "order_submitted", "sleeve": "A", "ticker": "H", "side": "buy", "qty": 50.0204, "order_type": "limit", "limit_price": 174.38, "client_order_id": "A-H-20261224-buy"}
+{"ts": "2026-12-24T14:30:07", "kind": "order_submitted", "sleeve": "A", "ticker": "POOL", "side": "buy", "qty": 44.9625, "order_type": "limit", "limit_price": 194.0, "client_order_id": "A-POOL-20261224-buy"}
+{"ts": "2026-12-24T14:30:08", "kind": "order_submitted", "sleeve": "A", "ticker": "SITE", "side": "buy", "qty": 80.8502, "order_type": "limit", "limit_price": 107.89, "client_order_id": "A-SITE-20261224-buy"}
+{"ts": "2026-12-24T14:30:08", "kind": "skip", "sleeve": "A", "ticker": "ERIE", "reason": "sleeve full"}
+{"ts": "2026-12-24T14:30:08", "kind": "run_end", "mode": "morning"}
