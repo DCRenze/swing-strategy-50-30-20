@@ -1,0 +1,10 @@
+{"ts": "2026-12-28T14:20:41", "kind": "run_start", "mode": "morning", "equity": 87274.49, "hwm": 100432.77, "drawdown": -0.131, "dry_run": false}
+{"ts": "2026-12-28T14:21:28", "kind": "data_asof", "signal_date": "2026-12-24", "trade_date": "2026-12-28", "sessions": 308}
+{"ts": "2026-12-28T14:21:28", "kind": "submit_window", "target": "09:30", "waited_s": 511.3, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-12-28T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "INSM", "side": "buy", "qty": 51.7109, "order_type": "limit", "limit_price": 168.77, "client_order_id": "A-INSM-20261228-buy"}
+{"ts": "2026-12-28T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "DUOL", "side": "buy", "qty": 53.564, "order_type": "limit", "limit_price": 162.93, "client_order_id": "A-DUOL-20261228-buy"}
+{"ts": "2026-12-28T14:30:01", "kind": "order_submitted", "sleeve": "A", "ticker": "SAIC", "side": "buy", "qty": 60.676, "order_type": "limit", "limit_price": 143.84, "client_order_id": "A-SAIC-20261228-buy"}
+{"ts": "2026-12-28T14:30:02", "kind": "order_submitted", "sleeve": "A", "ticker": "PSN", "side": "buy", "qty": 159.9682, "order_type": "limit", "limit_price": 54.56, "client_order_id": "A-PSN-20261228-buy"}
+{"ts": "2026-12-28T14:30:04", "kind": "order_submitted", "sleeve": "A", "ticker": "MAN", "side": "buy", "qty": 202.9454, "order_type": "limit", "limit_price": 43.0, "client_order_id": "A-MAN-20261228-buy"}
+{"ts": "2026-12-28T14:30:05", "kind": "order_submitted", "sleeve": "A", "ticker": "CERT", "side": "buy", "qty": 833.1233, "order_type": "limit", "limit_price": 10.48, "client_order_id": "A-CERT-20261228-buy"}
+{"ts": "2026-12-28T14:30:05", "kind": "run_end", "mode": "morning"}
