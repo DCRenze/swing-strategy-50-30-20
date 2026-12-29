@@ -1,0 +1,7 @@
+{"ts": "2026-12-29T14:20:48", "kind": "run_start", "mode": "morning", "equity": 87274.49, "hwm": 100432.77, "drawdown": -0.131, "dry_run": false}
+{"ts": "2026-12-29T14:21:48", "kind": "data_asof", "signal_date": "2026-12-28", "trade_date": "2026-12-29", "sessions": 309}
+{"ts": "2026-12-29T14:21:48", "kind": "submit_window", "target": "09:30", "waited_s": 491.4, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-12-29T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "VTRS", "side": "buy", "qty": 458.8773, "order_type": "limit", "limit_price": 19.02, "client_order_id": "A-VTRS-20261229-buy"}
+{"ts": "2026-12-29T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "CACI", "side": "buy", "qty": 12.6888, "order_type": "limit", "limit_price": 687.81, "client_order_id": "A-CACI-20261229-buy"}
+{"ts": "2026-12-29T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "MAN", "side": "buy", "qty": 205.1175, "order_type": "limit", "limit_price": 42.55, "client_order_id": "A-MAN-20261229-buy"}
+{"ts": "2026-12-29T14:30:00", "kind": "run_end", "mode": "morning"}
