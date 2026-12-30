@@ -1,0 +1,11 @@
+{"ts": "2026-12-30T14:20:31", "kind": "position_adopted", "ticker": "VTRS", "sleeve": "A", "entry_date": "2026-12-29", "entry_px": 19.02}
+{"ts": "2026-12-30T14:20:31", "kind": "run_start", "mode": "morning", "equity": 87311.19, "hwm": 100432.77, "drawdown": -0.1307, "dry_run": false}
+{"ts": "2026-12-30T14:21:49", "kind": "data_asof", "signal_date": "2026-12-29", "trade_date": "2026-12-30", "sessions": 310}
+{"ts": "2026-12-30T14:21:49", "kind": "submit_window", "target": "09:30", "waited_s": 490.3, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-12-30T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "CHD", "side": "buy", "qty": 81.1675, "order_type": "limit", "limit_price": 107.57, "client_order_id": "A-CHD-20261230-buy"}
+{"ts": "2026-12-30T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "CELH", "side": "buy", "qty": 273.2424, "order_type": "limit", "limit_price": 31.95, "client_order_id": "A-CELH-20261230-buy"}
+{"ts": "2026-12-30T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "VTRS", "reason": "already held"}
+{"ts": "2026-12-30T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "CACI", "side": "buy", "qty": 12.5249, "order_type": "limit", "limit_price": 697.1, "client_order_id": "A-CACI-20261230-buy"}
+{"ts": "2026-12-30T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "ACM", "side": "buy", "qty": 109.8147, "order_type": "limit", "limit_price": 79.51, "client_order_id": "A-ACM-20261230-buy"}
+{"ts": "2026-12-30T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "LOAR", "side": "buy", "qty": 113.4372, "order_type": "limit", "limit_price": 76.97, "client_order_id": "A-LOAR-20261230-buy"}
+{"ts": "2026-12-30T14:30:00", "kind": "run_end", "mode": "morning"}
