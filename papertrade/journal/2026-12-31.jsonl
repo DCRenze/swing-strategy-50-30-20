@@ -1,0 +1,16 @@
+{"ts": "2026-12-31T14:20:37", "kind": "position_adopted", "ticker": "ACM", "sleeve": "A", "entry_date": "2026-12-30", "entry_px": 79.5}
+{"ts": "2026-12-31T14:20:37", "kind": "position_adopted", "ticker": "CHD", "sleeve": "A", "entry_date": "2026-12-30", "entry_px": 107.57}
+{"ts": "2026-12-31T14:20:37", "kind": "run_start", "mode": "morning", "equity": 87261.53, "hwm": 100432.77, "drawdown": -0.1311, "dry_run": false}
+{"ts": "2026-12-31T14:21:55", "kind": "data_asof", "signal_date": "2026-12-30", "trade_date": "2026-12-31", "sessions": 310}
+{"ts": "2026-12-31T14:21:55", "kind": "submit_window", "target": "09:30", "waited_s": 484.9, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2026-12-31T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "MSFT", "side": "buy", "qty": 19.2337, "order_type": "limit", "limit_price": 453.69, "client_order_id": "A-MSFT-20261231-buy"}
+{"ts": "2026-12-31T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "META", "side": "buy", "qty": 12.6534, "order_type": "limit", "limit_price": 689.63, "client_order_id": "A-META-20261231-buy"}
+{"ts": "2026-12-31T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "HD", "side": "buy", "qty": 27.2538, "order_type": "limit", "limit_price": 320.18, "client_order_id": "A-HD-20261231-buy"}
+{"ts": "2026-12-31T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "ISRG", "side": "buy", "qty": 20.6793, "order_type": "limit", "limit_price": 421.97, "client_order_id": "A-ISRG-20261231-buy"}
+{"ts": "2026-12-31T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "REGN", "side": "buy", "qty": 8.5375, "order_type": "limit", "limit_price": 1022.1, "client_order_id": "A-REGN-20261231-buy"}
+{"ts": "2026-12-31T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "HPE", "side": "buy", "qty": 182.674, "order_type": "limit", "limit_price": 47.77, "client_order_id": "A-HPE-20261231-buy"}
+{"ts": "2026-12-31T14:30:01", "kind": "order_submitted", "sleeve": "A", "ticker": "DE", "side": "buy", "qty": 14.1374, "order_type": "limit", "limit_price": 617.24, "client_order_id": "A-DE-20261231-buy"}
+{"ts": "2026-12-31T14:30:01", "kind": "skip", "sleeve": "A", "ticker": "CL", "reason": "sleeve full"}
+{"ts": "2026-12-31T14:30:01", "kind": "skip", "sleeve": "A", "ticker": "RVMD", "reason": "sleeve full"}
+{"ts": "2026-12-31T14:30:01", "kind": "skip", "sleeve": "A", "ticker": "EW", "reason": "sleeve full"}
+{"ts": "2026-12-31T14:30:01", "kind": "run_end", "mode": "morning"}

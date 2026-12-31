@@ -4,6 +4,16 @@
       "sleeve": "A",
       "entry_date": "2026-12-29",
       "entry_px": 19.02
+    },
+    "ACM": {
+      "sleeve": "A",
+      "entry_date": "2026-12-30",
+      "entry_px": 79.5
+    },
+    "CHD": {
+      "sleeve": "A",
+      "entry_date": "2026-12-30",
+      "entry_px": 107.57
     }
   },
   "hwm": 100432.77
