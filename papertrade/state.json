@@ -14,6 +14,21 @@
       "sleeve": "A",
       "entry_date": "2026-12-30",
       "entry_px": 107.57
+    },
+    "DE": {
+      "sleeve": "A",
+      "entry_date": "2026-12-31",
+      "entry_px": 617.05
+    },
+    "HD": {
+      "sleeve": "A",
+      "entry_date": "2026-12-31",
+      "entry_px": 320.07
+    },
+    "MSFT": {
+      "sleeve": "A",
+      "entry_date": "2026-12-31",
+      "entry_px": 453.682
     }
   },
   "hwm": 100432.77

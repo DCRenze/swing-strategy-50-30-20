@@ -1,0 +1,17 @@
+{"ts": "2027-01-01T14:20:31", "kind": "position_adopted", "ticker": "DE", "sleeve": "A", "entry_date": "2026-12-31", "entry_px": 617.05}
+{"ts": "2027-01-01T14:20:31", "kind": "position_adopted", "ticker": "HD", "sleeve": "A", "entry_date": "2026-12-31", "entry_px": 320.07}
+{"ts": "2027-01-01T14:20:31", "kind": "position_adopted", "ticker": "MSFT", "sleeve": "A", "entry_date": "2026-12-31", "entry_px": 453.682}
+{"ts": "2027-01-01T14:20:31", "kind": "run_start", "mode": "morning", "equity": 87253.69, "hwm": 100432.77, "drawdown": -0.1312, "dry_run": false}
+{"ts": "2027-01-01T14:21:25", "kind": "data_asof", "signal_date": "2026-12-31", "trade_date": "2027-01-01", "sessions": 310}
+{"ts": "2027-01-01T14:21:25", "kind": "submit_window", "target": "09:30", "waited_s": 514.8, "note": "orders computed pre-open; holding until the bell"}
+{"ts": "2027-01-01T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "AAPL", "side": "buy", "qty": 26.204, "order_type": "limit", "limit_price": 332.98, "client_order_id": "A-AAPL-20270101-buy"}
+{"ts": "2027-01-01T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "MSFT", "reason": "already held"}
+{"ts": "2027-01-01T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "META", "side": "buy", "qty": 12.678, "order_type": "limit", "limit_price": 688.23, "client_order_id": "A-META-20270101-buy"}
+{"ts": "2027-01-01T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "WMT", "side": "buy", "qty": 71.6489, "order_type": "limit", "limit_price": 121.78, "client_order_id": "A-WMT-20270101-buy"}
+{"ts": "2027-01-01T14:30:00", "kind": "order_submitted", "sleeve": "A", "ticker": "V", "side": "buy", "qty": 20.3306, "order_type": "limit", "limit_price": 429.18, "client_order_id": "A-V-20270101-buy"}
+{"ts": "2027-01-01T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "COST", "reason": "sleeve full"}
+{"ts": "2027-01-01T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "GE", "reason": "sleeve full"}
+{"ts": "2027-01-01T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "ABBV", "reason": "sleeve full"}
+{"ts": "2027-01-01T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "ANET", "reason": "sleeve full"}
+{"ts": "2027-01-01T14:30:00", "kind": "skip", "sleeve": "A", "ticker": "PG", "reason": "sleeve full"}
+{"ts": "2027-01-01T14:30:00", "kind": "run_end", "mode": "morning"}
